@@ -28,7 +28,7 @@ const View = () => {
   const getMovies = async () => {
     try {
       const apiResponse = await axios.get(
-        " https://moviebe-947t.onrender.com"
+        "  https://moviebe-947t.onrender.com/movie"
       );
 
       setMovieData(apiResponse.data);
@@ -44,7 +44,7 @@ const View = () => {
   const deleteMovie = async (id) => {
     try {
       await axios.delete(
-        ` https://moviebe-947t.onrender.com/${id}`
+        `  https://moviebe-947t.onrender.com/movie/${id}`
       );
 
       toast.success("Movie Deleted Successfully");
