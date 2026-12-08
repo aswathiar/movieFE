@@ -37,7 +37,7 @@ const Add = () => {
     e.preventDefault();
 
     try {
-      await axios.post("http://localhost:3000/movie", movieData);
+      await axios.post(" https://moviebe-947t.onrender.com", movieData);
 
       toast.success("Movie Added Successfully");
 

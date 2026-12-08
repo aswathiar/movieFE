@@ -27,7 +27,7 @@ const Edit = () => {
   const getMovie = async () => {
     try {
       const result = await axios.get(
-        `http://localhost:3000/movie/${id}`
+        ` https://moviebe-947t.onrender.com/${id}`
       );
       setMovieData(result.data);
     } catch (error) {
@@ -51,7 +51,7 @@ const Edit = () => {
 
     try {
       await axios.put(
-        `http://localhost:3000/movie/${id}`,
+        ` https://moviebe-947t.onrender.com/${id}`,
         movieData
       );
 
